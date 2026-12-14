@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0138-copy-list-with-random-pointer](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0142-linked-list-cycle-ii) |
+| [0242-valid-anagram](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0242-valid-anagram) |
 ## Linked List
 |  |
 | ------- |
@@ -31,4 +32,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0152-maximum-product-subarray) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
