@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0138-copy-list-with-random-pointer](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0142-linked-list-cycle-ii) |
 | [0242-valid-anagram](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0347-top-k-frequent-elements) |
 ## Linked List
 |  |
 | ------- |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0031-next-permutation) |
 | [0049-group-anagrams](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0049-group-anagrams) |
 | [0152-maximum-product-subarray](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0152-maximum-product-subarray) |
+| [0347-top-k-frequent-elements](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0347-top-k-frequent-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -44,4 +46,25 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0347-top-k-frequent-elements) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0347-top-k-frequent-elements) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/RealAbhinav001/DSA-CPP/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
